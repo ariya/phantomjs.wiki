@@ -47,6 +47,8 @@ Several page capture projects utilizing PhantomJS:
 
  * [screenshot-service](https://github.com/arunkjn/screenshot-service) a pure phantomJS project to capture screenshot of any page with various configuration options. (does not use node.js)
 
+* [pyshotx](https://github.com/nacholibre/pyshotx), phantomJS screenshot server using multiple phantomjs processes and queues. (uses gevent and redis).
+
 <a id="tools" />
 ## Tools ##
 
