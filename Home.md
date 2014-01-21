@@ -38,4 +38,4 @@ Something does not work?
 * [[Source Code|Source Code]]
 * [[Test Suite|Test Suite]]
 * [[Release Preparation|Release Preparation]]
-* [[How to Report A Crash|Crash Reporting]]
+* [How to Report A Crash|Crash Reporting](http://phantomjs.org/crash-reporting.html)
