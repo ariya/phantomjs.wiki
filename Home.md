@@ -37,5 +37,5 @@ Something does not work?
 * [Contribution Guide](https://github.com/ariya/phantomjs/blob/master/CONTRIBUTING.md)
 * [[Source Code|Source Code]]
 * [[Test Suite|Test Suite]]
-* [[Release Preparation|Release Preparation]]
-* [How to Report A Crash|Crash Reporting](http://phantomjs.org/crash-reporting.html)
+* [Release Preparation](http://phantomjs.org/release-preparation.html)
+* [How to Report A Crash](http://phantomjs.org/crash-reporting.html)
