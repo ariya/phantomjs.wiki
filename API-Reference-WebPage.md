@@ -198,12 +198,13 @@ The given object should be in one of the following two formats:
 { format: 'A4', orientation: 'portrait', border: '1cm' }
 ```
 
-If no `paperSize` is defined, the size is defined by the web page. Supported dimension units are: `'mm'`, `'cm'`, `'in'`, `'px'`. No unit means `'px'`. Border is optional and defaults to `0`. Supported formats are: `'A3'`, `'A4'`, `'A5'`, `'Legal'`, `'Letter'`, `'Tabloid'`. Orientation (`'portrait'`, `'landscape'`) is optional and defaults to `'portrait'`.
+If no `paperSize` is defined, the size is defined by the web page. Supported dimension units are: `'mm'`, `'cm'`, `'in'`, `'px'`. No unit means `'px'`. Border is optional and defaults to `0`. A non-uniform border can be specified in the form `{left: '2cm', top: '2cm', right: '2cm', bottom: '3cm'}`. Supported formats are: `'A3'`, `'A4'`, `'A5'`, `'Legal'`, `'Letter'`, `'Tabloid'`. Orientation (`'portrait'`, `'landscape'`) is optional and defaults to `'portrait'`.
 
 Example:
 ```js
 page.paperSize = { width: '5in', height: '7in', border: '20px' };
 ```
+
 
 A repeating page `header` and `footer` can also be added via this property, as in [this example](https://github.com/ariya/phantomjs/blob/master/examples/printheaderfooter.js):
 ```js
