@@ -20,6 +20,8 @@ The following projects are based on PhantomJS. They provide extra functionalitie
 
  * [conjure](https://github.com/codeactual/conjure) lets you write CasperJS tests in BDD-style modules and run them with variable concurrency. Also provides additional stack tracing, helpers and module bootstrapping.
 
+ * [PhantomJS Google Charts](https://github.com/pstephan1187/PhantomJS-Google-Charts) lets you capture the svg data for charts produced by Google's JSAPI and use it server side. Examples would be to inject the charts into a PDF or to convert it to a JPG. 
+
 <a id="screenshot-utilities" />
 ## Screenshot Utilities ##
 
