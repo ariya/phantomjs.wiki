@@ -89,7 +89,7 @@ page.open(url, function (status) {
     page.evaluate(function () {
         return document.title;
     }, function(result){
-        console.log('Page title is ' + title);
+        console.log('Page title is ' + result);
     }); 
 });
 ```
