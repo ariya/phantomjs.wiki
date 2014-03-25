@@ -27,31 +27,32 @@ The following projects are based on PhantomJS. They provide extra functionalitie
 
 Several page capture projects utilizing PhantomJS:
 
- * [pageres](https://github.com/sindresorhus/pageres), a command-line tool and Node.js module to get screenshots of website(s) in few different resolutions to make sure they are responsive (uses Node.js)
+ * **command-line**
+   * [capturejs](https://github.com/superbrothers/capturejs) (Node.js)
+   * [pageres](https://github.com/sindresorhus/pageres) - get screenshots of website(s) in few different resolutions to make sure they are responsive (Node.js) 
+   * [phantomjs-screenshots](https://github.com/hggh/phantomjs-screenshots), a system for running screenshot tasks defined in JSON format (Node.js)
+ * **web-service**
+   * [screenshot-app](https://github.com/visionmedia/screenshot-app) (Node.js)
+   * [screenshot-as-a-service](https://github.com/fzaninotto/screenshot-as-a-service) (Node.js)
+   * [screenshot-service](https://github.com/arunkjn/screenshot-service) a pure phantomJS project to capture screenshot of any page with various configuration options
+   * [screenshot](https://github.com/jegade/Screenshot) (Dancer)
+   * [screenshot-webservice](https://github.com/gre/screenshot-webservice) (Play2)
+   * [pyshotx](https://github.com/nacholibre/pyshotx) a screenshot server using multiple phantomJS processes and queues (Gevent, Redis)
+ * **API**
+   * Node.js:
+     * [node-webshot](https://github.com/brenden/node-webshot)
+     * [pageres](https://github.com/sindresorhus/pageres), a command-line tool and Node.js module to get screenshots of website(s) in few different resolutions to make sure they are responsive (uses Node.js)
+   * Django
+     * [django-screamshot](https://github.com/makinacorpus/django-screamshot)
+   * PHP
+     * [PHP Screen](https://github.com/microweber/screen) a PHP interface to Phantom JS to make website screenshots.
+   * Sinatra
+     * [grabshot](https://github.com/bjeanes/grabshot), a simple Sinatra-based API to take screenshots and respond asynchronously to a provided callback URL.
 
- * [capturejs](https://github.com/superbrothers/capturejs), a command-line tool using Node.js
 
- * [django-screamshot](https://github.com/makinacorpus/django-screamshot) (uses Django and CasperJS).
 
- * [node-webshot](https://github.com/brenden/node-webshot) (uses Node.js).
 
- * [phantomjs-screenshots](https://github.com/hggh/phantomjs-screenshots), a system for running screenshot tasks defined in JSON format.
 
- * [Screenshot](https://github.com/jegade/Screenshot) (uses Dancer).
-
- * [screenshot-app](https://github.com/visionmedia/screenshot-app) (uses Node.js).
-
- * [screenshot-as-a-service](https://github.com/fzaninotto/screenshot-as-a-service) (uses Node.js).
-
- * [screenshot-webservice](https://github.com/gre/screenshot-webservice) (uses Play2).
-
- * [grabshot](https://github.com/bjeanes/grabshot), a simple Sinatra-based API to take screenshots and respond asynchronously to a provided callback URL.
-
- * [PHP Screen](https://github.com/microweber/screen) a PHP interface to Phantom JS to make website screenshots.
-
- * [screenshot-service](https://github.com/arunkjn/screenshot-service) a pure phantomJS project to capture screenshot of any page with various configuration options. (does not use node.js)
-
-* [pyshotx](https://github.com/nacholibre/pyshotx) a screenshot server using multiple phantomJS processes and queues. (uses gevent and redis).
 
 <a id="tools" />
 ## Tools ##
