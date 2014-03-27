@@ -631,7 +631,7 @@ if (typeof window.callPhantom === 'function') {
 _PhantomJS (server-side)_  
 ```js
 page.onCallback = function(data) {
-    if (data && data.secret && (data.secret === 'ghostly') {
+    if (data && data.secret && data.secret === 'ghostly') {
         return 'Accepted.';
     }
     return 'DENIED!';
