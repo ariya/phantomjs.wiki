@@ -8,3 +8,30 @@ The main goal before we will create a branch for 2 version is make PhantomJS bui
 **Links**
 * KDAB repository: https://github.com/KDAB/phantomjs
 * Vitallium's repository: https://github.com/Vitallium/phantomjs-qt5
+
+**Getting the source code**
+````
+git clone https://github.com/KDAB/phantomjs.git
+cd phantomjs
+git submodule init
+git submodule update
+````
+
+**IMPORTANT!** Be sure to have fontconfig dev packages installed, and ICU too.
+
+##Building##
+
+**Linux:**
+`sh build.sh --confirm --jobs 10`
+
+**Mac:**
+`sh build.sh --confirm --jobs 10 --qt-config "-I /opt/local/include/ -L /opt/local/lib/" # adjust the paths to wherever you installed libicu.`
+
+**Windows:**
+**Supported toolchains:** MSVC2012 
+
+After you will get the source code, clone [this repository](https://github.com/Vitallium/phantomjs-3rdparty-win) to `src\qt\3rdparty`. This will download all 3rd party libraries, headers, which are needed to build PhantomJS 2 on Windows.
+
+**NOTE** Repository contains libraries for MSVC2012. If you need other versions, please let me know ([Vitallium](https://github.com/Vitallium)) by creating an issue in repository.
+
+Now you are ready to build. Just run `build.cmd` from top directory.
