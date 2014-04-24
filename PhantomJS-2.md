@@ -27,6 +27,12 @@ git submodule update
 **Mac:**
 `sh build.sh --confirm --jobs 10 --qt-config "-I /opt/local/include/ -L /opt/local/lib/" # adjust the paths to wherever you installed libicu.`
 
+**FreeBSD:**
+Edit build.sh:
+  - Add OSTYPE=freebsd
+  - Change the two "make -j$COMPILE_JOBS" lines near the end to call `gmake` instead of `make`
+  - Follow the Linux instructions above
+
 **Windows:**
 **Supported toolchains:** MSVC2012 
 
