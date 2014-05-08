@@ -1,5 +1,7 @@
 The next version, PhantomJS 2, is still in the development. It will be based on Qt 5.
 
+As of May 2014 it is based on webkit 538.1 (7 months old).
+
 ##Source code##
 The original repository doesn't contain a branch for PhantomJS 2 yet.
 We have two main repositories: [KDAB](https://github.com/KDAB/phantomjs) and [Vitallium's](https://github.com/Vitallium/phantomjs-qt5). We're in the process of merge these two repositories into one.
@@ -32,7 +34,9 @@ sudo apt-get install sqlite3 libsqlite3-dev ruby gperf bison flex libfontconfig1
 ##Building##
 
 **Linux:**
-`sh build.sh --confirm --jobs 10`
+`bash build.sh --confirm --jobs 10`
+
+(Using `sh`, instead of `bash` explicitly, has been reported to fail on some systems.)
 
 **Mac:**
 `sh build.sh --confirm --jobs 10 --qt-config "-I /opt/local/include/ -L /opt/local/lib/" # adjust the paths to wherever you installed libicu.`
