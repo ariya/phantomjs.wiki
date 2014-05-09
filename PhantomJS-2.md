@@ -29,6 +29,8 @@ On Ubuntu/Mint, the following line should install all the build dependencies:
 sudo apt-get install sqlite3 libsqlite3-dev ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 ttf-mscorefonts-installer fontconfig libfreetype6
 ```
 
+> **Note:** Ubuntu 14.04 uses the ICU package 'libicu52' instead.
+
 (Thanks to Andrew Hamilton on the mailing list; also "a665424" and "phantomhappy")
 
 ##Building##
