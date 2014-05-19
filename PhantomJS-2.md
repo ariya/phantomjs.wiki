@@ -41,7 +41,9 @@ sudo apt-get install sqlite3 libsqlite3-dev ruby gperf bison flex libfontconfig1
 (Using `sh`, instead of `bash` explicitly, has been reported to fail on some systems.)
 
 **Mac:**
-`sh build.sh --confirm --jobs 10 --qt-config "-I /opt/local/include/ -L /opt/local/lib/" # adjust the paths to wherever you installed libicu.`
+```bash
+sh build.sh --confirm --jobs 10 --qt-config "-I /opt/local/include/ -L /opt/local/lib/" # adjust the paths to wherever you installed libicu.
+```
 
 **FreeBSD:**
 Edit build.sh:
