@@ -71,10 +71,14 @@ After you get the source code, clone [this repository](https://github.com/Vitall
 
 **NOTE:** Repository contains libraries for MSVC2012. If you need other versions, please let me know ([Vitallium](https://github.com/Vitallium)) by creating an issue in repository.
 
-Now you are ready to build. Just run
+**NOTE:** You must have Perl, Python, and Ruby on PATH.
+
+Use Visual Studio Command Prompt, go to `src\qt\qtbase`, and run `configure.bat`.  This might fail, but you should get `src\qt\qtbase\bin\qmake.exe`.
+
+Now you are ready to build. Use Visual Studio Command Prompt and run
 
 ```
 build.cmd
 ```
 
-from top directory.
+from top directory.  The results will go into `bin`.
