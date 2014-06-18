@@ -52,7 +52,7 @@ $ brew link fontconfig icu4c
 Then, launch the build:
 ```bash
 chmod +x build.sh
-./build.sh --confirm --jobs 10 --qt-config "-I /opt/local/include/ -L /opt/local/lib/"
+./build.sh --confirm --jobs 10 --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
 ```
 
 ### FreeBSD
