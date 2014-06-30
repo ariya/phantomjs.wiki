@@ -11,7 +11,7 @@ The following table summarizes the list of various test frameworks and the corre
 |[Preamble](http://jeffschwartz.github.io/preamble/) | built-in |
 | [Buster.JS](http://busterjs.org)| built-in|
 | [Capybara](http://jnicklas.github.com/capybara) |[Poltergeist](https://github.com/jonleighton/poltergeist), [Terminus](http://terminus.jcoglan.com)
-| [Mocha](http://visionmedia.github.com/mocha) | [mocha-phantomjs](http://metaskills.net/mocha-phantomjs) |
+| [Mocha](http://visionmedia.github.com/mocha) | [Chutzpah](http://chutzpah.codeplex.com), [mocha-phantomjs](http://metaskills.net/mocha-phantomjs) |
 | [FuncUnit](http://funcunit.com) | built-in|
 | [Hiro](http://hirojs.com) | built-in|
 | [Karma](http://karma-runner.github.com/) (née Testacular) | built-in |
