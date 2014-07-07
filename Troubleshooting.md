@@ -52,9 +52,13 @@ Remote debugging permits inspection of the script and web page via another WebKi
 phantomjs --remote-debugger-port=9000 test.js
 ```
 
-After that, open Safari/Chrome and go to the http://ipaddress:9000. The browser will show the familiar [Web Inspector interface](http://www.webkit.org/blog/1620/webkit-remote-debugging/) which in this case works on the script being tested.
+After that, open Safari/Chrome/Chromium and go to the URL <tt>http://ipaddress:9000</tt>.  If you executed the <code>phantomjs</code> command on the same machine, it will be <tt>http://127.0.0.1:9000</tt>
 
-To run your script, simply enter the ```__run()``` command in the Web Inspector Console. Alternatively, use `--remote-debugger-autorun=yes` command-line argument to have your script launched immediately.
+You will see a list of links.  Click the first (it may say "about:blank").  It will show a version of the [Web Inspector interface](http://www.webkit.org/blog/1620/webkit-remote-debugging/) which in this case works on the script being tested..
+
+To set breakpoints, look for your script in the drop-down in the Scripts tab; it should have the same URL that you just clicked on.
+
+After setting breakpoints (or if you are using <code>debugger</code> instead), to run your script, simply enter the ```__run()``` command in the Web Inspector Console. Alternatively, use `--remote-debugger-autorun=yes` command-line argument to have your script launched immediately.
 
 To debug inside a target web page requires two inspectors and a multi-step process using a function like this:
 
@@ -73,7 +77,7 @@ function debugPage() {
 1. navigate to debugging port in web browser
 1. get first web inspector for phantom context
 1. from the web browser console execute ```__run()```, which will hit first debugger point
-1. navigate to debugging port in a second web browser tab
+1. navigate to debugging port (<tt>http://127.0.0.1:9000</tt> if you use 9000 and everything is on the same machine) in a second web browser tab
 1. get second web inspector (for page context)
 1. return to the first web inspector tab and click continue on debugger
 1. navigate back to second tab and you should find debugger waiting
