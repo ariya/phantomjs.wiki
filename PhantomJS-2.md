@@ -4,21 +4,9 @@ As of May 2014 it is based on webkit 538.1 (7 months old).
 
 ## Source code
 
-The original repository doesn't contain a branch for PhantomJS 2 yet.
-We have two main repositories: [KDAB](https://github.com/KDAB/phantomjs) and [Vitallium's](https://github.com/Vitallium/phantomjs-qt5). We're in the process of merge these two repositories into one.
-
-The main goal before we will create a branch for 2 version is make PhantomJS build on all supported platforms: Linux, OS X and Windows. Those repositories can be found at:
-
-  * KDAB repository: https://github.com/KDAB/phantomjs
-  * Vitallium's repository: https://github.com/Vitallium/phantomjs-qt5
-
-### Downloading the source
-
 ````
-$ git clone https://github.com/Vitallium/phantomjs-qt5.git
+$ git clone git://github.com/ariya/phantomjs.git
 $ cd phantomjs
-$ git submodule init
-$ git submodule update
 ````
 
 ## Building
@@ -88,3 +76,12 @@ build.cmd
 ```
 
 from top directory.  The results will go into `bin`.
+
+## Further Development
+
+We have two development repositories: [KDAB](https://github.com/KDAB/phantomjs) and [Vitallium's](https://github.com/Vitallium/phantomjs-qt5). We're in the process of merge these two repositories into one.
+
+The main goal before we will create a branch for 2 version is make PhantomJS build on all supported platforms: Linux, OS X and Windows. Those repositories can be found at:
+
+  * KDAB repository: https://github.com/KDAB/phantomjs
+  * Vitallium's repository: https://github.com/Vitallium/phantomjs-qt5
