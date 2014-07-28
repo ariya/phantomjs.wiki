@@ -31,6 +31,12 @@ On Debian-based distro, just run:
 ```bash
 $ sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6
 ```
+
+On Fedora-based distro (tested on CentOS 6), just run:
+```bash
+$ sudo yum -y install gcc gcc-c++ make flex bison gperf ruby openssl-devel freetype-devel fontconfig-devel libicu-devel sqlite-devel
+```
+
 Then, launch the build:
 ```bash
 chmod +x build.sh
