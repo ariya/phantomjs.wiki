@@ -11,6 +11,8 @@ $ cd phantomjs
 
 ## Building
 
+**Warning**: Building PhantomJS 2 from source can take a very long time (~30 minutes with 4 parallel compile jobs).
+
 ### Linux
 
 First, install the following packages: `sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6`.
