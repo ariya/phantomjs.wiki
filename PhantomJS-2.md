@@ -28,7 +28,7 @@ $ sudo yum -y install gcc gcc-c++ make flex bison gperf ruby openssl-devel freet
 Then, launch the build:
 ```bash
 chmod +x build.sh
-./build.sh --confirm --jobs 10
+./build.sh --confirm
 ```
 
 **NOTE:** Using `sh`, instead of `bash` explicitly, has been reported to fail on some systems.
@@ -46,7 +46,7 @@ $ brew link fontconfig icu4c
 Then, launch the build:
 ```bash
 chmod +x build.sh
-./build.sh --confirm --jobs 10 --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
+./build.sh --confirm --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
 ```
 
 ### FreeBSD
