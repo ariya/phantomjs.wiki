@@ -37,7 +37,7 @@ chmod +x build.sh
 
 ### Mac OS X
 
-First, install the following packages: `fontconfig icu4c`.
+PhantomJS 2 depends on [ICU](http://site.icu-project.org/).
 
 If you use [Homebrew](http://brew.sh/), just run:
 ```bash
@@ -45,9 +45,18 @@ $ brew install fontconfig icu4c
 $ brew link fontconfig icu4c
 ```
 
+If you don't/can't/won't use Homebrew, install ICU like this:
+
+```bash
+$ curl -O http://download.icu-project.org/files/icu4c/53.1/icu4c-53_1-src.tgz
+$ tar xf icu4c-53_1-src.tgz
+$ cd icu/source && ./runConfigureICU MacOSX
+$ make -j4
+$ sudo make install
+```
+
 Then, launch the build:
 ```bash
-chmod +x build.sh
 ./build.sh --confirm --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
 ```
 
