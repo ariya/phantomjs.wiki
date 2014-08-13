@@ -42,7 +42,7 @@ PhantomJS 2 depends on [ICU](http://site.icu-project.org/).
 If you use [Homebrew](http://brew.sh/), just run:
 ```bash
 $ brew install fontconfig icu4c
-$ brew link fontconfig icu4c
+$ brew link fontconfig icu4c (note: you may need to use --force)
 ```
 
 If you don't/can't/won't use Homebrew, install ICU like this:
