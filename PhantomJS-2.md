@@ -95,4 +95,4 @@ We have two development repositories: [KDAB](https://github.com/KDAB/phantomjs) 
 The main goal before we will create a branch for 2 version is make PhantomJS build on all supported platforms: Linux, OS X and Windows. Those repositories can be found at:
 
   * KDAB repository: https://github.com/KDAB/phantomjs
-  * Vitallium's repository: https://github.com/Vitallium/phantomjs-qt5
+  * Vitallium's repository: https://github.com/Vitallium/phantomjs
