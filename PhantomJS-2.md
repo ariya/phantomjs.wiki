@@ -39,7 +39,6 @@ $ sudo yum -y install gcc gcc-c++ make flex bison gperf ruby openssl-devel freet
 
 Then, launch the build:
 ```bash
-chmod +x build.sh
 ./build.sh --confirm
 ```
 
