@@ -1,6 +1,6 @@
 Before asking questions or looking for some advice, make sure to check the following:
 
-* [[Troubleshooting|Troubleshooting]]
+* [Troubleshooting Tips](http://phantomjs.org/troubleshooting.html)
 * [Frequently Asked Question](http://phantomjs.org/faq.html) (FAQ)
 
 If the problem is not covered there, post the question to the mailing list: [groups.google.com/d/forum/phantomjs](https://groups.google.com/d/forum/phantomjs).
