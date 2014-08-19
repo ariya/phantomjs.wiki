@@ -1,41 +1,17 @@
-## Get Started
+## PhantomJS 2
 
-* [Download and Installation](http://phantomjs.org/download.html)
-* [Build from Source](http://phantomjs.org/build.html)
-* [Release Notes](http://phantomjs.org/releases.html)
+PhantomJS 2 is the next major update. It is still in the stabilization phase.
 
-## Learn
+When is the official release date for PhantomJS 2? It will be released when it is ready. Monitor the [mailing-list](https://groups.google.com/forum/#!forum/phantomjs) to get notified.
 
-* [[Quick Start|Quick Start]]
-* [[Headless Testing|Headless Testing]]
-* [[Screen Capture|Screen Capture]]
-* [[Network Monitoring|Network Monitoring]]
-* [[Page Automation|Page Automation]]
-* [[Inter-Process Communication|Inter-Process Communication]]
-* [[API Reference|API Reference]]
+For now, you have to [[build it from source|PhantomJS 2]].
 
-## Get Help
+ Help us testing this bleeding-edge version! If you find any issues or if you need help, use the [mailing-list](https://groups.google.com/forum/#!forum/phantomjs).
 
-Something does not work?
+## PhantomJS 1
 
-* [[Troubleshooting|Troubleshooting]]
-* [Frequently Asked Question](http://phantomjs.org/faq.html) (FAQ)
-* [[Support|Support]]
+New to PhantomJS? [Install it](http://phantomjs.org/download.html) and read the [quick start guide](http://phantomjs.org/quick-start.html).
 
-## Explore
+Ready to explore more? Read the official [documentation](http://phantomjs.org/documentation/) and [API reference](http://phantomjs.org/api/). Study the [included examples](http://phantomjs.org/examples/index.html).
 
-* [[Examples|Examples]]
-* [[Best Practices|Best Practices]]
-* [[Tips and Tricks|Tips and Tricks]]
-* [[Supported Web Standards|Supported Web Standards]]
-* [[Buzz|Buzz]]: blog posts, articles, etc
-* [[Who's Using PhantomJS?|Users]]
-* [[Related Projects|Related Projects]]
-
-## Contribute
-
-* [Contribution Guide](https://github.com/ariya/phantomjs/blob/master/CONTRIBUTING.md)
-* [[Source Code|Source Code]]
-* [[Test Suite|Test Suite]]
-* [Release Preparation](http://phantomjs.org/release-preparation.html)
-* [How to Report A Crash](http://phantomjs.org/crash-reporting.html)
+Something does not work? Check the [troubleshooting guide](http://phantomjs.org/troubleshooting.html) and the [FAQ](http://phantomjs.org/faq.html). If necessary, [[ask questions|Support]] on the mailing-list.
