@@ -5,6 +5,13 @@ Before asking questions or looking for some advice, make sure to check the follo
 
 If the problem is not covered there, post the question to the mailing list: [groups.google.com/d/forum/phantomjs](https://groups.google.com/d/forum/phantomjs).
 
+**Note**:
+
+* Refrain from asking PhantomJS contributors/developers _directly_. Use the above mailing-list only.
+* Do not post questions to the [issue tracker](https://github.com/ariya/phantomjs/issues). It is reserved for reporting specific issues or bugs.
+
+### Effective Q&A
+
 Things to remember when you ask a question:
 
 * **Search the archive** before you ask a question. A similar discussion might have taken place before.
@@ -20,5 +27,3 @@ problem, try to analyze and solve it yourself first **before** asking for help.
 
 * PhantomJS is a big project, you must be willing to spend your **time** and **effort** to learn it. Remember,
 you can not become a Grand Master just by skimming some chess learning book (unless you are Chuck Norris).
-
-Last but not least, please use the mailing-list for support questions and refrain from asking PhantomJS contributors/developers directly.
