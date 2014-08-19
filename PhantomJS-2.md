@@ -15,12 +15,14 @@ cd phantomjs
 
 ### Linux
 
-First, install the following packages: `sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev`.
+First, install the development packages of the following tools and libraries: GNU C++ compiler, bison, flex, gperf, Perl, Ruby, SQLite, FreeType, FontConfig, OpenSSL, and ICU. The actual package names may vary from one distribution to another.
 
-On Debian-based distro, just run:
+On Debian-based distro (tested on Ubuntu 14.04), just run:
+
 ```bash
 sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev
 ```
+Note: It is recommend also to install `ttf-mscorefonts-installer` package.
 
 On Fedora-based distro (tested on CentOS 6), just run:
 ```bash
