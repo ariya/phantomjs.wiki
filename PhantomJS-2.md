@@ -15,11 +15,21 @@ $ cd phantomjs
 
 ### Linux
 
-First, install the following packages: `sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6`.
+First, install the following packages: `sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev`.
+
+On recent Ubuntu distros, the libicu48 package doesn't exist. You can build it with the following commands:
+```bash
+curl http://download.icu-project.org/files/icu4c/4.8.1.1/icu4c-4_8_1_1-src.tgz -O
+tar -xvf icu4c-4_8_1_1-src.tgz
+cd icu/source
+./configure
+make
+sudo make install
+```
 
 On Debian-based distro, just run:
 ```bash
-$ sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6
+$ sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev
 ```
 
 On Fedora-based distro (tested on CentOS 6), just run:
