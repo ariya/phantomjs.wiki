@@ -5,8 +5,8 @@ As of May 2014 it is based on webkit 538.1 (7 months old).
 ## Source code
 
 ````
-$ git clone git://github.com/ariya/phantomjs.git
-$ cd phantomjs
+git clone git://github.com/ariya/phantomjs.git
+cd phantomjs
 ````
 
 ## Building
@@ -29,12 +29,12 @@ sudo make install
 
 On Debian-based distro, just run:
 ```bash
-$ sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev
+sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev
 ```
 
 On Fedora-based distro (tested on CentOS 6), just run:
 ```bash
-$ sudo yum -y install gcc gcc-c++ make flex bison gperf ruby openssl-devel freetype-devel fontconfig-devel libicu-devel sqlite-devel
+sudo yum -y install gcc gcc-c++ make flex bison gperf ruby openssl-devel freetype-devel fontconfig-devel libicu-devel sqlite-devel
 ```
 
 Then, launch the build:
