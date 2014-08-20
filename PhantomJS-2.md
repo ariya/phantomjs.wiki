@@ -20,13 +20,15 @@ First, install the development packages of the following tools and libraries: GN
 On Debian-based distro (tested on Ubuntu 14.04), just run:
 
 ```bash
-sudo apt-get install sqlite3 libsqlite3-dev g++ ruby gperf bison flex libfontconfig1 libfontconfig1-dev libicu48 libicu-dev ttf-mscorefonts-installer fontconfig libfreetype6 libssl-dev
+sudo apt-get install g++ flex bison gperf ruby perl \
+  libsqlite3-dev libfontconfig1-dev libicu-dev libfreetype6 libssl-dev
 ```
 Note: It is recommend also to install `ttf-mscorefonts-installer` package.
 
 On Fedora-based distro (tested on CentOS 6), just run:
 ```bash
-sudo yum -y install gcc gcc-c++ make flex bison gperf ruby openssl-devel freetype-devel fontconfig-devel libicu-devel sqlite-devel
+sudo yum -y install gcc gcc-c++ make flex bison gperf ruby \
+  openssl-devel freetype-devel fontconfig-devel libicu-devel sqlite-devel
 ```
 
 Then, launch the build:
