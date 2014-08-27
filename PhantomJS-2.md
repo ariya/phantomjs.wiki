@@ -40,12 +40,12 @@ Then, launch the build:
 
 ### Mac OS X
 
-PhantomJS 2 depends on [ICU](http://site.icu-project.org/).
+PhantomJS 2 depends on [ICU](http://site.icu-project.org/) and QT5.
 
 If you use [Homebrew](http://brew.sh/), just run:
 ```bash
-brew install fontconfig icu4c
-brew link fontconfig icu4c (note: you may need to use --force)
+brew install fontconfig icu4c qt5
+brew link fontconfig icu4c qt5 # (note: you may need to use --force)
 ```
 
 If you don't/can't/won't use Homebrew, install ICU like this:
@@ -58,7 +58,7 @@ make -j4
 sudo make install
 ```
 
-Then, launch the build:
+Then, launch the build (if you've installed qt5 from homebrew use -I and -L paths supplied by it):
 ```bash
 ./build.sh --confirm --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
 ```
