@@ -21,7 +21,8 @@ On Debian-based distro (tested on Ubuntu 14.04), just run:
 
 ```bash
 sudo apt-get install g++ flex bison gperf ruby perl \
-  libsqlite3-dev libfontconfig1-dev libicu-dev libfreetype6 libssl-dev
+  libsqlite3-dev libfontconfig1-dev libicu-dev libfreetype6 libssl-dev \
+  libpng-dev libjpeg-dev
 ```
 Note: It is recommend also to install `ttf-mscorefonts-installer` package.
 
