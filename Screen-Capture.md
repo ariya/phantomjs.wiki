@@ -1,1 +1,1 @@
-Moved to https://github.com/ariya/phantomjs/wiki/Screen-Capture.
+Moved to http://phantomjs.org/screen-capture.html.
