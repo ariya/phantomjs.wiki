@@ -65,6 +65,17 @@ Then, launch the build:
 ./build.sh --confirm --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
 ```
 
+If build failed with the following message:
+```
+make[1]: *** No rule to make target `qt/mkspecs/macx-g++/qmake.conf', needed by `Makefile.phantomjs'.  Stop.
+make: *** [sub-src-phantomjs-pro-make_first-ordered] Error 2
+````
+try this:
+  * make sure you have no system-installed cmake and qmake as phantomjs uses its own (you may need to `brew unlink cmake` etc)
+  * make sure you have no auto-generated Makefiles from previous builds (those failed ones) - like `src/Makefile.phantomjs`
+  * run `make clean` in order to delete all previously generated files
+  * run `./build.sh --confirm`
+
 ### FreeBSD
 
 You will need to edit build.sh:
