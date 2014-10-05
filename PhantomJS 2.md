@@ -41,26 +41,7 @@ Then, launch the build:
 **NOTE:** Using `sh`, instead of `bash` explicitly, has been reported to fail on some systems.
 
 ### Mac OS X
-
-PhantomJS 2 depends on [ICU](http://site.icu-project.org/).
-
-If you use [Homebrew](http://brew.sh/), just run:
-```bash
-brew install icu4c
-brew link icu4c # (note: you may need to use --force)
-```
-
-If you don't/can't/won't use Homebrew, install ICU like this:
-
-```bash
-curl -O http://download.icu-project.org/files/icu4c/53.1/icu4c-53_1-src.tgz
-tar xf icu4c-53_1-src.tgz
-cd icu/source && ./runConfigureICU MacOSX
-make -j4
-sudo make install
-```
-
-Then, launch the build:
+Launch the build:
 ```bash
 ./build.sh --confirm --qt-config "-I /usr/local/include/ -L /usr/local/lib/"
 ```
