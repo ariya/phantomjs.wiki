@@ -77,7 +77,7 @@ Use Visual Studio Command Prompt, run in the top directory.  The results will go
 build.cmd
 ```
 
-**NOTE:** That will use ``MSVC2013`` 3rdparty libraries.  If you want a different version, edit ``build.cmd``, set ``3RD_PARTY_LIBRARIES_REPO_BRANCH`` to point to the branch of [https://github.com/Vitallium/phantomjs-3rdparty-win] that you want.  If you need other versions, please let [Vitallium](https://github.com/Vitallium) by creating an issue in that repository.
+**NOTE:** That will use ``MSVC2013`` 3rdparty libraries.  If you want a different version, edit ``build.cmd``, set ``3RD_PARTY_LIBRARIES_REPO_BRANCH`` to point to the branch of https://github.com/Vitallium/phantomjs-3rdparty-win that you want.  If you need other versions, please let [Vitallium](https://github.com/Vitallium) by creating an issue in that repository.
 
 **NOTE:** ``git.exe`` has to be on PATH.  If you are using a wrapper (``git.cmd``, ``git.bat``, etc.) modify ``build.cmd`` and replace "git.exe" with whatever you have on the PATH.
 
