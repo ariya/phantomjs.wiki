@@ -69,21 +69,17 @@ You will need to edit build.sh:
 
 **NOTE:** ``MSVC2012`` is the toolchain currently supported.
 
-After you get the source code, clone [this repository](https://github.com/Vitallium/phantomjs-3rdparty-win) to `src\qt\3rdparty`. This will download all 3rd party libraries, headers, which are needed to build PhantomJS 2 on Windows.
+**NOTE:** You must have Perl, Python, Ruby, and Git on PATH.
 
-**NOTE:** Repository contains libraries for MSVC2012. If you need other versions, please let me know ([Vitallium](https://github.com/Vitallium)) by creating an issue in repository.
-
-**NOTE:** You must have Perl, Python, and Ruby on PATH.
-
-Use Visual Studio Command Prompt, go to `src\qt\qtbase`, and run `configure.bat`.  This might fail, but you should get `src\qt\qtbase\bin\qmake.exe`.
-
-Now you are ready to build. Use Visual Studio Command Prompt and run
+Use Visual Studio Command Prompt, run in the top directory.  The results will go into `bin`:
 
 ```
 build.cmd
 ```
 
-from top directory.  The results will go into `bin`.
+**NOTE:** That will use ``MSVC2013`` 3rdparty libraries.  If you want a different version, edit ``build.cmd``, set ``3RD_PARTY_LIBRARIES_REPO_BRANCH`` to point to the branch of [https://github.com/Vitallium/phantomjs-3rdparty-win] that you want.  If you need other versions, please let [Vitallium](https://github.com/Vitallium) by creating an issue in that repository.
+
+**NOTE:** ``git.exe`` has to be on PATH.  If you are using a wrapper (``git.cmd``, ``git.bat``, etc.) modify ``build.cmd`` and replace "git.exe" with whatever you have on the PATH.
 
 ## Further Development
 
