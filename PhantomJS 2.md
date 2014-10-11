@@ -67,7 +67,7 @@ You will need to edit build.sh:
 
 ### Windows
 
-**NOTE:** ``MSVC2012`` is the toolchain currently supported.
+**NOTE:** Supported toolchains: ``MSVC2012`` and ``MSVC2013``.
 
 **NOTE:** You must have Perl, Python, Ruby, and Git on PATH.
 
