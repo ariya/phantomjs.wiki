@@ -82,7 +82,7 @@ build.cmd
 **NOTE:** ``git.exe`` has to be on PATH.  If you are using a wrapper (``git.cmd``, ``git.bat``, etc.) modify ``build.cmd`` and replace "git.exe" with whatever you have on the PATH.
 
 To generate a Visual Studio project, run ``qt\qtbase\bin\qmake -tp vc`` from the ``src`` directory (it will generate a .vcxproj). 
-Make sure your project's INCLUDE/LIBRARY points to ``{PHANTOMJS_ROOT}\src\qt\3rdparty\{LIBRARY}`` (for all the libraries [icu, libxml, openssl, ...]
+Make sure your project's INCLUDE/LIBRARY points to ``{PHANTOMJS_ROOT}\src\qt\3rdparty\{LIBRARY}`` (for all the libraries [icu, libxml, openssl, ...])
 
 **NOTE:** Enabling incremental linking will make the linkage process faster.
 
