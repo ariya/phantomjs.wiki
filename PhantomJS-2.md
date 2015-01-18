@@ -84,6 +84,8 @@ build.cmd
 To generate a Visual Studio project, run ``qt\qtbase\bin\qmake -tp vc`` from the ``src`` directory (it will generate a .vcxproj). 
 Make sure your project's INCLUDE/LIBRARY points to ``{PHANTOMJS_ROOT}\src\qt\3rdparty\{LIBRARY}`` (for all the libraries [icu, libxml, openssl, ...])
 
+If you wish to visualize QtString values without installing the QtExtension, read [this blog post](http://ib-krajewski.blogspot.ca/2014/05/qstring-and-qbytearray-in-visualstudio.html).
+
 **NOTE:** Enabling incremental linking will make the linkage process faster.
 
 ## Further Development
