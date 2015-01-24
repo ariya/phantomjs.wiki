@@ -1,1 +1,0 @@
-Moved to http://phantomjs.org/inter-process-communication.html.
