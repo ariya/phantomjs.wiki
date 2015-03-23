@@ -1,1 +1,1 @@
-Atleast list the tools to examine a dump file.
+A detailed page can be found here: http://phantomjs.org/crash-reporting.html
