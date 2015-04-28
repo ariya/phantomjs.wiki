@@ -1,2 +1,1 @@
-
-***
+Moved to http://phantomjs.org/examples/index.html.
