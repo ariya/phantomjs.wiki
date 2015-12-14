@@ -1,1 +1,1 @@
-test
+Moved to http://phantomjs.org/repl.html.
