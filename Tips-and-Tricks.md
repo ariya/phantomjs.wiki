@@ -1,1 +1,0 @@
-Moved to http://phantomjs.org/tips-and-tricks.html.
