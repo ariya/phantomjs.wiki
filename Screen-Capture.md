@@ -1,1 +1,0 @@
-![](http://marketing.cwi.com.br/Content/img/logo-horizontal-escuro.png)
