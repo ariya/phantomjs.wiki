@@ -1,1 +1,1 @@
-test
+[Examples](http://phantomjs.org/examples/) are now located at the [PhantomJS website](http://phantomjs.org/).
