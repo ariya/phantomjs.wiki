@@ -1,1 +1,1 @@
-[Examples](http://phantomjs.org/examples/) descriptions are now located at the [PhantomJS website](http://phantomjs.org/). The source can be found in the [examples](https://github.com/ariya/phantomjs/tree/master/examples) folder in the repository.
+[Examples](http://phantomjs.org/examples/) descriptions  are now located at the [PhantomJS website](http://phantomjs.org/). The source can be found in the [examples](https://github.com/ariya/phantomjs/tree/master/examples) folder in the repository.
