@@ -1,8 +1,1 @@
-adadfasdfasdf
-asdf
-as
-df
-as
-df
-as
-df
+Moved to http://phantomjs.org/screen-capture.html.
