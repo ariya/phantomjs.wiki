@@ -1,1 +1,1 @@
-Plz add permissions 
+Moved to http://phantomjs.org/network-monitoring.html.
