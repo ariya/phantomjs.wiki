@@ -3,6 +3,7 @@ _**This is a living document. As the codebase is updated, we hope to keep this d
 **Note:** This page serves as a reference. To learn step-by-step on how to use PhantomJS, please refer to the [[Quick Start guide|Quick Start]].
 
 <a name="webpage-module" />
+
 ## Module: WebPage ##
 A `WebPage` object encapsulates a web page. It is usually instantiated using the following pattern:
 ```js
@@ -62,17 +63,21 @@ Internal methods to trigger callbacks :
 
 
 <a name="webpage-properties" />
+
 ### Properties ###
 
 <a name="webpage-canGoBack" />
+
 #### `canGoBack` ####
 
 
 <a name="webpage-canGoForward" />
+
 #### `canGoForward` ####
 
 
 <a name="webpage-clipRect" />
+
 #### `clipRect` {object} ####
 This property defines the rectangular area of the web page to be rasterized when [`WebPage#render`](#webpage-render) is invoked. If no clipping rectangle is set, [`WebPage#render`](#webpage-render) will process the entire web page.
 
@@ -82,16 +87,19 @@ page.clipRect = { top: 14, left: 3, width: 400, height: 300 };
 ```
 
 <a name="webpage-content" />
+
 #### `content` {string} ####
 This property stores the content of the web page (main frame), enclosed in an HTML/XML element. Setting the property will effectively reload the web page with the new content.
 
 See also [`plainText`](#webpage-plainText) to get the content without any HTML tags.
 
 <a name="webpage-cookies" />
+
 #### `cookies` [[Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object)] ####
 Get or set [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object) visible to the current URL (though, for setting, use of [`WebPage#addCookie`](#webpage-addCookie) is preferred). This array will be pre-populated by any existing Cookie data visible to this URL that is stored in the CookieJar, if any. See [`phantom.cookies`](https://github.com/ariya/phantomjs/wiki/API-Reference-phantom#wiki-phantom-cookies) for more information on the CookieJar.
 
 <a name="webpage-customHeaders" />
+
 #### `customHeaders` {object} ####
 **Introduced:** PhantomJS 1.5  
 This property specifies additional HTTP request headers that will be sent to the server for every request issued (for pages _and_ resources). The default value is an empty object `{}`. Headers names and values get encoded in US-ASCII before being sent. Please note that the 'User-Agent' should be set using the [`WebPage#settings`](#webpage-settings), setting the 'User-Agent' property in this property will _overwrite_ the value set via `WebPage#settings`.
@@ -118,77 +126,94 @@ page.onInitialized = function() {
 ```
 
 <a name="webpage-event" />
+
 #### `event` ####
 
 <a name="webpage-focusedFrameName" />
+
 #### `focusedFrameName` ####
 
 
 <a name="webpage-frameContent" />
+
 #### `frameContent` {string} ####
 **Introduced:** PhantomJS 1.7  
 This property stores the content of the web page's _currently active_ frame (which may or may not be the main frame), enclosed in an HTML/XML element. Setting the property will effectively reload the web page with the new content.
 
 
 <a name="webpage-frameName" />
+
 #### `frameName` ####
 
 
 
 <a name="webpage-framePlainText" />
+
 #### `framePlainText` {string} ####
 **Introduced:** PhantomJS 1.7  
 Read-only. This property stores the content of the web page's _currently active_ frame (which may or may not be the main frame) as plain text &mdash; no element tags!
 
 <a name="webpage-frameTitle" />
+
 #### `frameTitle` ####
 
 
 <a name="webpage-frameUrl" />
+
 #### `frameUrl` {string} ####
 **Introduced:** PhantomJS 1.7  
 Read-only. This property gets the current URL of the web page's _currently active_ frame (which may or may not be the main frame).
 
 <a name="webpage-framesCount" />
+
 #### `framesCount` ####
 
 
 
 <a name="webpage-framesName" />
+
 #### `framesName` ####
 
 
 <a name="webpage-libraryPath" />
+
 #### `libraryPath` {string} ####
 This property stores the path which is used by [`WebPage#injectJs`](#webpage-injectJs) function to
 resolve the script name. Initially it is set to the location of the
 script invoked by PhantomJS.
 
 <a name="webpage-navigationLocked" />
+
 #### `navigationLocked` {boolean} ####
 This property defines whether navigation away from the page is permitted or not. If it is set to `true`, then the page is locked to the current URL. Defaults to `false`.
 
 <a name="webpage-offlineStoragePath" />
+
 #### `offlineStoragePath` ####
 
 
 <a name="webpage-offlineStorageQuota" />
+
 #### `offlineStorageQuota` ####
 
 
 <a name="webpage-ownsPages" />
+
 #### `ownsPages` ####
 
 
 <a name="webpage-pages" />
+
 #### `pages` ####
 
 
 <a name="webpage-pagesWindowName" />
+
 #### `pagesWindowName` ####
 
 
 <a name="webpage-paperSize" />
+
 #### `paperSize` {object} ####
 This property defines the size of the web page when rendered as a PDF.
 
@@ -224,12 +249,14 @@ A repeating page `header` and `footer` can also be added via this property, as i
 ```
 
 <a name="webpage-plainText" />
+
 #### `plainText` {string} ####
 Read-only. This property stores the content of the web page (main frame) as plain text &mdash; no element tags!
 
 See also: [`content`](#webpage-content) which returns the content with element tags.
 
 <a name="webpage-scrollPosition" />
+
 #### `scrollPosition` {object} ####
 This property defines the scroll position of the web page.
 
@@ -239,6 +266,7 @@ page.scrollPosition = { top: 100, left: 0 };
 ```
 
 <a name="webpage-settings" />
+
 #### `settings` {object} ####
 This property stores various settings of the web page:
  * `javascriptEnabled` defines whether to execute the script in
@@ -256,15 +284,18 @@ This property stores various settings of the web page:
 **Note:** The `settings` apply only during the initial call to the [`WebPage#open`](#webpage-open) function. Subsequent modification of the `settings` object will not have any impact.
 
 <a name="webpage-title" />
+
 #### `title` ####
 
 
 <a name="webpage-url" />
+
 #### `url` {string} ####
 **Introduced:** PhantomJS 1.7  
 Read-only. This property gets the current URL of the web page (main frame).
 
 <a name="webpage-viewportSize" />
+
 #### `viewportSize` {object} ####
 This property sets the size of the viewport for the layout process. It is useful to set the preferred initial size before loading the page, e.g. to choose between `'landscape'` vs `'portrait'`.
 
@@ -276,9 +307,11 @@ page.viewportSize = { width: 480, height: 800 };
 ```
 
 <a name="webpage-windowName" />
+
 #### `windowName` ####
 
 <a name="webpage-zoomFactor" />
+
 #### `zoomFactor` {number} ####
 This property specifies the scaling factor for the [`WebPage#render`](#webpage-render) and [`WebPage#renderBase64`](#webpage-renderBase64) functions. The default is `1`, i.e. 100% zoom.
 
@@ -295,9 +328,11 @@ page.render('capture.png');
 
 
 <a name="webpage-functions" />
+
 ### Functions ###
 
 <a name="webpage-addCookie" />
+
 #### `addCookie(Cookie)` {boolean} ####
 **Introduced:** PhantomJS 1.7  
 Add a [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object) to the page.  If the domains do not match, the Cookie will be ignored/rejected. Returns `true` if successfully added, otherwise `false`.
@@ -312,21 +347,25 @@ page.addCookie({
 ```
 
 <a name="webpage-childFramesCount" />
+
 #### `childFramesCount()` ####
 
 Deprecated.
 
 <a name="webpage-childFramesName" />
+
 #### `childFramesName()` ####
 
 Deprecated.
 
 <a name="webpage-clearCookies" />
+
 #### `clearCookies()` {void} ####
 **Introduced:** PhantomJS 1.7  
 Delete all [Cookies](#cookie) visible to the current URL.
 
 <a name="webpage-close" />
+
 #### `close()` {void} ####
 **Introduced:** PhantomJS 1.7  
 Close the page and releases the memory heap associated with it. Do not use the page instance after calling this.
@@ -334,11 +373,13 @@ Close the page and releases the memory heap associated with it. Do not use the p
 Due to some technical limitations, the web page object might not be completely garbage collected. This is often encountered when the same object is used over and over again. Calling this function may stop the increasing heap allocation.
 
 <a name="webpage-currentFrameName" />
+
 #### `currentFrameName()` ####
 
 Deprecated.
 
 <a name="webpage-deleteCookie" />
+
 #### `deleteCookie(cookieName)` {boolean} ####
 **Introduced:** PhantomJS 1.7  
 Delete any [Cookies](#cookie) visible to the current URL with a 'name' property matching `cookieName`. Returns `true` if successfully deleted, otherwise `false`.
@@ -349,6 +390,7 @@ page.deleteCookie('Added-Cookie-Name');
 ```
 
 <a name="webpage-evaluate" />
+
 #### `evaluate(function, arg1, arg2, ...)` {object} ####
 Evaluates the given function in the context of the web page. The execution is sandboxed, the web page has no access to the `phantom` object and it can't probe its own setting.
 
@@ -380,29 +422,36 @@ page.open('http://m.bing.com', function(status) {
 functions, DOM nodes, etc. will _not_ work!
 
 <a name="webpage-evaluateAsync" />
+
 #### `evaluateAsync(function)` {void} ####
 Evaluates the given function in the context of the web page without blocking the current execution. The function returns immediately and there is no return value. This is useful to run some script asynchronously.
 
 <a name="webpage-evaluateJavaScript" />
+
 #### `evaluateJavaScript(str)` ####
 
 <a name="webpage-getPage" />
+
 #### `getPage(windowName)` ####
 
 
 <a name="webpage-go" />
+
 #### `go(index)` ####
 
 
 
 <a name="webpage-goBack" />
+
 #### `goBack()` ####
 
 
 <a name="webpage-goForward" />
+
 #### `goForward()` ####
 
 <a name="webpage-includeJs" />
+
 #### `includeJs(url, callback)` {void} ####
 Includes external script from the specified `url` (usually a remote location) on the page and executes the `callback` upon completion.
 
@@ -414,12 +463,16 @@ page.includeJs('http://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js'
 ```
 
 <a name="webpage-injectJs" />
+
 #### `injectJs(filename)` {boolean} ####
 Injects external script code from the specified file into the page (like [`WebPage#includeJs`](#webpage-includeJs), except that the file does not need to be accessible from the hosted page). If the file cannot be found in the current directory, `libraryPath` is used for additional look up. This function returns `true` if injection is successful, otherwise it returns `false`.
 
 <a name="webpage-open" />
+
 #### `open(url, callback)` {void} ####
+
 #### `open(url, method, callback)` {void} ####
+
 #### `open(url, method, data, callback)` {void} ####
 Opens the `url` and loads it to the page. Once the page is loaded, the optional `callback` is called using [`WebPage#onLoadFinished`](#webpage-onLoadFinished), and also provides the page status to the function (`'success'` or `'fail'`).
 
@@ -443,11 +496,13 @@ page.open('http://www.google.com/', 'POST', data, function(status) {
 ```
 
 <a name="webpage-openUrl" />
+
 #### `openUrl(url, httpConf, settings)` ####
 
 
 
 <a name="webpage-release" />
+
 #### `release()` {void} ####
 **Stability:** _DEPRECATED_ - Use [`WebPage#close`](#webpage-close))  
 Releases memory heap associated with this page. Do not use the page instance after calling this.
@@ -455,10 +510,12 @@ Releases memory heap associated with this page. Do not use the page instance aft
 Due to some technical limitations, the web page object might not be completely garbage collected. This is often encountered when the same object is used over and over again. Calling this function may stop the increasing heap allocation.
 
 <a name="webpage-reload" />
+
 #### `reload()` ####
 
 
 <a name="webpage-render" />
+
 #### `render(filename, options)` {void} ####
 Renders the web page to an image buffer and saves it as the specified `filename`. The special files `/dev/stdout` and `/dev/stderr` can be used here. The `options` hash is optional, and may contain these options: `format` and `quality`. 
 
@@ -488,6 +545,7 @@ The output format is determined automatically by the file extension. Supported f
  * And any other formats available in the QImage class.
 
 <a name="webpage-renderBase64" />
+
 #### `renderBase64(format)` ####
 Renders the web page to an image buffer and returns the result as a [Base64](http://en.wikipedia.org/wiki/Base64)-encoded string representation of that image.
 
@@ -497,6 +555,7 @@ Supported formats include:
  * JPEG
 
 <a name="webpage-sendEvent" />
+
 #### `sendEvent(mouseEventType[, mouseX, mouseY, button='left'])` or `sendEvent(keyboardEventType, keyOrKeys, [null, null, modifier])` ####
 Sends an event to the web page. [1.7 implementation source](https://github.com/ariya/phantomjs/blob/63e06cb/src/webpage.cpp#L1015).
 
@@ -533,6 +592,7 @@ It simulate a shift+alt+A keyboard combination.
 
 
 <a name="webpage-setContent" />
+
 #### `setContent(content, url)` ####
 **Introduced:** PhantomJS 1.8
 
@@ -542,30 +602,37 @@ The webpage will be reloaded with the new content and the current location set a
 
 
 <a name="webpage-stop" />
+
 #### `stop()` ####
 
 
 <a name="webpage-switchToFocusedFrame" />
+
 #### `switchToFocusedFrame()` ####
 
 <a name="webpage-switchToFrame" />
+
 #### `switchToFrame(frameName)` or `switchToFrame(framePosition)` ####
 
 
 <a name="webpage-switchToChildFrame" />
+
 #### `switchToChildFrame(frameName)` or `switchToChildFrame(framePosition)` ####
 
 deprecated
 
 <a name="webpage-switchToMainFrame" />
+
 #### `switchToMainFrame()` ####
 
 
 <a name="webpage-switchToParentFrame" />
+
 #### `switchToParentFrame()` ####
 
 
 <a name="webpage-uploadFile" />
+
 #### `uploadFile(selector, filename)` ####
 Uploads the specified file (`filename`) to the form element associated with the `selector`.
 
@@ -578,9 +645,11 @@ page.uploadFile('input[name=image]', '/path/to/some/photo.jpg');
 
 
 <a name="webpage-callbacks" />
+
 ### Callbacks ###
 
 <a name="webpage-onAlert" />
+
 #### `onAlert` ###
 **Introduced:** PhantomJS 1.0  
 This callback is invoked when there is a JavaScript `alert` on the web page. The only argument passed to the callback is the string for the message. There is no return value expected from the callback handler.
@@ -593,6 +662,7 @@ page.onAlert = function(msg) {
 ```
 
 <a name="webpage-onCallback" />
+
 #### `onCallback` ####
 **Stability:** _EXPERIMENTAL_  
 **Introduced:** PhantomJS 1.6  
@@ -640,6 +710,7 @@ page.onCallback = function(data) {
 
 
 <a name="webpage-onClosing" />
+
 #### `onClosing` ####
 **Introduced:** PhantomJS 1.7  
 This callback is invoked when the `WebPage` object is being closed, either via [`WebPage#close`](#webpage-close) in the PhantomJS outer space or via [`window.close`](https://developer.mozilla.org/docs/DOM/window.close) in the page's client-side.  It is _not_ invoked when child/descendant pages are being closed unless you also hook them up individually. It takes one argument, `closingPage`, which is a reference to the page that is closing. Once the `onClosing` handler has finished executing (returned), the `WebPage` object `closingPage` will become invalid.
@@ -652,6 +723,7 @@ page.onClosing = function(closingPage) {
 ```
 
 <a name="webpage-onConfirm" />
+
 #### `onConfirm` ####
 **Introduced:** PhantomJS 1.6  
 This callback is invoked when there is a JavaScript `confirm` on the web page. The only argument passed to the callback is the string for the message. The return value of the callback handler can be either `true` or `false`, which are equivalent to pressing the "OK" or "Cancel" buttons presented in a JavaScript `confirm`, respectively.
@@ -665,6 +737,7 @@ page.onConfirm = function(msg) {
 ```
 
 <a name="webpage-onConsoleMessage" />
+
 #### `onConsoleMessage` ####
 **Introduced:** PhantomJS 1.2  
 This callback is invoked when there is a JavaScript `console` message on the web page. The callback may accept up to three arguments: the string for the message, the line number, and the source identifier.
@@ -681,6 +754,7 @@ page.onConsoleMessage = function(msg, lineNum, sourceId) {
 Note: line number and source identifier are not used yet, at least in phantomJS <= 1.8.1. You receive undefined values.
 
 <a name="webpage-onError" />
+
 #### `onError` ####
 **Introduced:** PhantomJS 1.5  
 This callback is invoked when there is a JavaScript execution error. It is a good way to catch problems when evaluating a script in the web page context. The arguments passed to the callback are the error message and the stack trace [as an Array].
@@ -700,10 +774,12 @@ page.onError = function(msg, trace) {
 ```
 
 <a name="webpage-onFilePicker" />
+
 #### `onFilePicker` ####
 
 
 <a name="webpage-onInitialized" />
+
 #### `onInitialized` ####
 **Introduced:** PhantomJS 1.3  
 This callback is invoked _after_ the web page is created but _before_ a URL is loaded. The callback may be used to change global objects.
@@ -720,6 +796,7 @@ page.onInitialized = function() {
 ```
 
 <a name="webpage-onLoadFinished" />
+
 #### `onLoadFinished` ####
 **Introduced:** PhantomJS 1.2  
 This callback is invoked when the page finishes the loading. It may accept a single argument indicating the page's `status`: `'success'` if no network errors occurred, otherwise `'fail'`.
@@ -735,6 +812,7 @@ page.onLoadFinished = function(status) {
 ```
 
 <a name="webpage-onLoadStarted" />
+
 #### `onLoadStarted` ####
 **Introduced:** PhantomJS 1.2  
 This callback is invoked when the page starts the loading. There is no argument passed to the callback.
@@ -751,6 +829,7 @@ page.onLoadStarted = function() {
 ```
 
 <a name="webpage-onNavigationRequested" />
+
 #### `onNavigationRequested` ####
 **Introduced:** PhantomJS 1.6  
 By implementing this callback, you will be notified when a navigation event happens and know if it will be blocked (by [`WebPage#navigationLocked`](#webpage-navigationLocked)). Takes the following arguments:
@@ -770,6 +849,7 @@ page.onNavigationRequested = function(url, type, willNavigate, main) {
 ```
 
 <a name="webpage-onPageCreated" />
+
 #### `onPageCreated` ####
 **Introduced:** PhantomJS 1.7  
 This callback is invoked when a new child window (but _not_ deeper descendant windows) is created by the page, e.g. using [`window.open`](https://developer.mozilla.org/docs/DOM/window.open). In the PhantomJS outer space, this `WebPage` object will not yet have called its own [`WebPage#open`](#webpage-open) method yet and thus does not yet know its requested URL ([`WebPage#url`](#webpage-url)). Therefore, the most common purpose for utilizing a `WebPage#onPageCreated` callback is to decorate the page (e.g. hook up callbacks, etc.).
@@ -786,6 +866,7 @@ page.onPageCreated = function(newPage) {
 ```
 
 <a name="webpage-onPrompt" />
+
 #### `onPrompt` ####
 **Introduced:** PhantomJS 1.6  
 This callback is invoked when there is a JavaScript `prompt` on the web page. The arguments passed to the callback are the string for the message (`msg`) and the default value (`defaultVal`) for the prompt answer. The return value of the callback handler should be a string.
@@ -801,6 +882,7 @@ page.onPrompt = function(msg, defaultVal) {
 ```
 
 <a name="webpage-onResourceRequested" />
+
 #### `onResourceRequested` ####
 **Introduced:** PhantomJS 1.2  
 This callback is invoked when the page requests a resource. The first argument to the callback is the `requestData` metadata object. The second argument is the `networkRequest` object itself.
@@ -826,6 +908,7 @@ The `networkRequest` object contains these functions:
  * `setHeader(key, value)`
 
 <a name="webpage-onResourceReceived" />
+
 #### `onResourceReceived` ####
 **Introduced:** PhantomJS 1.2  
 This callback is invoked when the a resource requested by the page is received. The only argument to the callback is the `response` metadata object.
@@ -852,6 +935,7 @@ The `response` metadata object contains these properties:
  * `statusText`: http status text. ex: `OK`
 
 <a name="webpage-onResourceTimeout" />
+
 #### `onResourceTimeout` ####
 **Introduced:** PhantomJS 1.2  
 This callback is invoked when the a resource requested by the page timeout according to `settings.resourceTimeout`. The only argument to the callback is the `request` metadata object.
@@ -873,6 +957,7 @@ The `request` metadata object contains extra error related properties:
  * `errorString`: text message of the error
 
 <a name="webpage-onUrlChanged" />
+
 #### `onUrlChanged` ####
 **Introduced:** PhantomJS 1.6  
 This callback is invoked when the URL changes, e.g. as it navigates away from the current URL. The only argument to the callback is the new `targetUrl` string.
@@ -887,6 +972,7 @@ To retrieve the old URL, use the onLoadStarted callback.
 
 
 <a name="webpage-onResourceError" />
+
 #### `onResourceError` ####
 **Introduced:** PhantomJS 1.9
 This callback is invoked when a web page was unable to load resource. The only argument to the callback is
@@ -908,55 +994,68 @@ The `resourceError` metadata object contains these properties:
 
 
 <a name="webpage-callbacks-triggers" />
+
 ### Callbacks triggers ###
 
 These function call callbacks. Used for tests...
 
 <a name="webpage-closing" />
+
 #### `closing(page)` ####
 
 
 <a name="webpage-initialized" />
+
 #### `initialized()` ####
 
 
 
 <a name="webpage-javaScriptAlertSent" />
+
 #### `javaScriptAlertSent(message)` ####
 
 
 <a name="webpage-javaScriptConsoleMessageSent" />
+
 #### `javaScriptConsoleMessageSent(message)` ####
 
 
 <a name="webpage-loadFinished" />
+
 #### `loadFinished(status)` ####
 
 
 
 <a name="webpage-loadStarted" />
+
 #### `loadStarted()` ####
 
 
 <a name="webpage-navigationRequested" />
+
 #### `navigationRequested(url, navigationType, navigationLocked, isMainFrame)` ####
 
 
 <a name="webpage-rawPageCreated" />
+
 #### `rawPageCreated(page)` ####
 
 
 <a name="webpage-resourceReceived" />
+
 #### `resourceReceived(request)` ####
 
 
 <a name="webpage-resourceRequested" />
+
 #### `resourceRequested(resource)` ####
 
 
 <a name="webpage-resourceError" />
+
 #### `resourceError(resource)` ####
 
 
 <a name="webpage-urlChanged" />
+
 #### `urlChanged(url)` ####
