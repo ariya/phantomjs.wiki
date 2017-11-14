@@ -1,13 +1,1 @@
-
-<html    <head>
-    </head>
-    <body>
-        <div style="-webkit-column-count:2;column-count:2">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis tortor diam, accumsan tempor commodo eget, sollicitudin ut nulla. Vestibulum iaculis faucibus luctus. Morbi nec semper sapien. Nulla sagittis nunc eget metus laoreet, eget porttitor urna egestas. Fusce luctus faucibus posuere. Sed mattis pharetra accumsan. Praesent suscipit porttitor aliquam.
-            Donec vitae nulla non leo interdum dignissim. Nam sed neque a magna vestibulum ornare non ac ante. Sed tincidunt mi vitae accumsan iaculis. Etiam quam mauris, lobortis eget eleifend eget, sollicitudin non urna. Sed ornare malesuada enim, quis gravida enim sagittis quis. Mauris eu bibendum justo. Donec interdum eu erat in lacinia. Nam ac ante id eros suscipit tincidunt. Fusce bibendum metus turpis, in aliquet sapien interdum et.
-            Erabitur sit amet sapien id libero pharetra euismod vitae in risus. Cras malesuada leo vitae posuere lobortis. Donec lobortis commodo aliquam. Vestibulum eget pulvinar ipsum, at feugiat nunc. Duis pellentesque a velit eget dignissim. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam arcu urna, auctor sit amet pretium vitae, consectetur ut dolor.
-            Etiam pretium, felis eget adipiscing pulvinar, libero magna tincidunt magna, in lobortis orci mauris quis quam. Maecenas justo tellus, ultrices ac consequat eu, vehicula sed enim. Morbi et elementum odio. Mauris iaculis eget quam ac adipiscing. Praesent et dignissim libero, viverra tincidunt tellus. Suspendisse et sollicitudin velit. Donec cursus ut augue eu porttitor. Donec quis fringilla mi, non pulvinar orci. Fusce rutrum placerat elit sit amet elementum. Duis ac mi hendrerit lectus auctor interdum eu eget tellus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin in congue metus. Integer lacus neque, pellentesque sed ultricies et, placerat et risus. Nulla lacinia arcu sit amet nisi suscipit pulvinar. Vestibulum sollicitudin ornare egestas.
-            Etiam congue massa pulvinar dui vestibulum, ut lacinia nibh sollicitudin. Mauris ac ligula nulla. Proin viverra euismod nisl in venenatis. Phasellus nisi sapien, ultrices eget feugiat vel, ultrices et nisl. Phasellus et pulvinar ante. Ut hendrerit sapien tellus, vitae consectetur quam commodo id. In scelerisque id mauris sed euismod. Fusce ultricies porttitor nisl, non pretium sapien ullamcorper et. Sed tincidunt, lorem ac semper pharetra, felis felis luctus neque, eget venenatis enim arcu ac massa. Quisque mi libero, blandit eget ipsum sed, pellentesque venenatis orci.
-        </div>
-    </body>
-</html>
+Moved to http://phantomjs.org/supported-web-standards.html.
